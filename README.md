@@ -4,6 +4,15 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.4
+
+- **Replay video on every result screen:** plays right away, with your crosshair path (yellow line), a label for every shot (Perfect flick, Overflick, Underflick, Off the line, Late, Miss), shot-by-shot navigation with a "Mistakes only" filter, and a momentum bar that shows where your run was strong or dropped
+- **Much more analysis:** score and accuracy over time, pace, flick speed per direction, over- and underflicks, path efficiency, kills per second, last runs, and strengths & weaknesses with a fix-it playlist
+- **Ranks:** Iron to Aimr Legend, each in three steps. Your Skill Rating uses your 5 best runs of the last 30 days in all five skills, so climbing needs real, regular training
+- **Weapon in your hands:** a first-person rifle with recoil, muzzle flash and sway, glowing in your robot's colour (can be turned off)
+- **My setup:** your sens, cm/360, DPI and mouse weight next to a drawing of your desk (mouse, grip, mousepad to scale, how you aim, cm/360 ruler) with a setup check, and the Sensitivity Finder one click away
+- Everything is free. There is no Pro version
+
 ## New in 1.3
 
 - **Start animation:** crosshair, ring, flash, logo (click to skip, can be turned off in Settings)
