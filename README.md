@@ -4,6 +4,15 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.3
+
+- **Start animation:** crosshair, ring, flash, logo (click to skip, can be turned off in Settings)
+- **Clearer menus:** six main tabs at the top (Play, Train, Versus, Progress, Games, Shop), settings and help as icons; big pages are split into sub tabs with clear headings instead of one long page
+- **3D replay with tracers:** after every drill and every 1v1 fight watch the run again in 3D, with a line for every shot (green = hit, red = miss), timeline, speed and three cameras (your view, behind you, overview)
+- **Fight statistics:** kills, deaths, K/D, accuracy, head shots, best streak, credits earned
+- **Credits & Robot Shop:** every kill in a 1v1 fight gives 50 credits; buy robots (Scout, Sentinel, Vanguard, Phantom, Titan, Nova) with idle and walk animations, glow, particles, orbiting orbs or halos. Your robot is what the other player sees. All robots share one hitbox, so skins never change who wins. Credits only exist in Aimr and cannot be bought
+- **Game covers:** poster covers drawn by Aimr for every game, or set your own picture from your PC per game (stays on your PC; Aimr ships no official artwork)
+
 ## New in 1.2
 
 - **Game library:** 27 games with checked sensitivity values (Counter-Strike 2, Valorant, Rainbow Six Siege, Overwatch 2, Marvel Rivals, Apex, Fortnite, Call of Duty, Quake, Source games and more) as tiles with search and style filter. Pick your **main game** and Aimr converts your sens, suggests drills and a program for its style. Missing a game? Add it by measuring cm/360 once
