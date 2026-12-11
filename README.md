@@ -4,6 +4,18 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.5
+
+- **Quick match:** finds another player in your network automatically. Nobody there? You fight a **bot** that is as strong as you (the bot runs around, takes cover and shoots back)
+- **3D party lobby:** every player stands on a glowing pad as their robot, with name and rank above the head; free pads show "+". Map select (Neon Arena, Rust Yard, Pillar Hall), lobby chat, ready check
+- **Friends list:** add players as friends, see who is online in your network and invite them with one click
+- **Versus rank:** an Elo rating from 1v1 fights (Iron to Aimr Legend). Wins against stronger players count more; bots count half and only up to Diamond
+- **Dances:** buy dances in the shop, press B in a fight, and the winner's robot dances on the end screen
+- **Name and rank over every robot** in fights and in the lobby
+- **Cleaner result screen:** the replay video comes first (smaller), then two tabs: Overview and Details & charts
+- **Smaller text** everywhere, so more fits on the screen
+- Everything is free, no Pro version
+
 ## New in 1.4
 
 - **Replay video on every result screen:** plays right away, with your crosshair path (yellow line), a label for every shot (Perfect flick, Overflick, Underflick, Off the line, Late, Miss), shot-by-shot navigation with a "Mistakes only" filter, and a momentum bar that shows where your run was strong or dropped
