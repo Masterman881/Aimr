@@ -1,25 +1,44 @@
 # Aimr – aim trainer by ViaCode
 
-Free 3D aim trainer for Windows. Train flicking, tracking, target switching and reaction with the same sensitivity as in your game, level up, collect badges and fight your friends 1v1.
+Free 3D aim trainer for Windows. Train flicking, tracking, target switching, reaction and tactical aim with the exact sensitivity of your game, see where every shot landed, level up, collect badges and fight your friends 1v1.
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
-## Features
+## New in 1.2
+
+- **Game library:** 27 games with checked sensitivity values (Counter-Strike 2, Valorant, Rainbow Six Siege, Overwatch 2, Marvel Rivals, Apex, Fortnite, Call of Duty, Quake, Source games and more) as tiles with search and style filter. Pick your **main game** and Aimr converts your sens, suggests drills and a program for its style. Missing a game? Add it by measuring cm/360 once
+- **Aim down sights / scope:** right mouse (or left trigger) zooms; the sens while zoomed follows the monitor distance match you choose (0 %, 56.25 %, 75 %, 100 %)
+- **Controller support:** right stick aim with speed, dead zone, response curve and invert Y; triggers shoot and zoom; works in drills, tactical drills and the 1v1 fight; the left stick moves the pointer in menus
+- **Shot Vision:** after every run see where each shot landed around the target and replay your aim path
+- **Error diagnosis:** overshoot, undershoot, flick beside the line, late reaction, tracking slip and shots while moving, counted per run
+- **Weakness drill:** Aimr finds your weakest spot (for example flicks to the left, long flicks that stop short, losing targets on direction changes) and builds a drill only for that
+- **Tactical drills** in a shooting range with bots: Strafe Duel (bots strafe, jump and crouch; moving shots fly wide, so counter-strafe), Peek & Hold, Headline (head shots only), Spray Control and Spray Chaos (recoil patterns, fixed or random), Microshot
+- **Adaptive difficulty** that follows your level, and **drill tuning** (size, speed, length) with fair ratings
+- **Guided programs** (Foundations, Tactical Precision, Tracking Control, Flick Speed): one session per day as a daily mission
+- **Warm-up timer:** 8, 10 or 12 minutes for your main game, ends by itself
+- **Community routines:** share a routine as a code (`AIMR1-…`) with tags like Tactical shooter, Tracking-heavy or Warm-up
+- **Smarter sensitivity help:** background calibration compares your normal runs on different sensitivities across sessions; a **Sensitivity Randomizer** trains you to adapt
+- **Ask the coach:** offline answers from your own data (biggest weakness, is my sens right, am I improving, why do I miss, what to train today)
+- **Leaderboard** with the players you met in Versus
+- **Help page** with short texts, pictures and video clips for people who never did aim training
+
+## All features
 
 - **Game-style menus** with a live 3D room in the background, sounds and animations
-- **9 drills:** Snapline, Triad, Pinpoint (flicking) · Drift, Jitter, Orbit (tracking) · Relay, Hydra (target switching) · Blink (reaction)
-- **Smart Plan:** a playlist built from your weak spots, plus Warm-Up, focus playlists and your own playlist
+- **16 drills:** Snapline, Triad, Pinpoint, Microshot (flicking) · Drift, Jitter, Orbit (tracking) · Relay, Hydra (switching) · Blink (reaction) · Strafe Duel, Peek & Hold, Headline, Spray Control, Spray Chaos (tactical)
+- **Smart Plan:** a playlist built from your weak spots, plus focus playlists and your own playlist
 - **Benchmark** in three tiers with strengths and weaknesses
-- **Results after every run:** grade (S to D), rating, accuracy, reaction or time on target, history chart and coach notes
-- **Coach with 15 methods:** miss direction, flick speed per direction (Fitts' law), short vs long flicks, speed vs accuracy, first-shot rate, fatigue, consistency, tracking lag/lead, horizontal vs vertical, reaction to direction changes, reaction time, 30-day trend and plateau, benchmark and a combined sensitivity hint
+- **Results after every run:** grade (S to D), rating, accuracy, reaction or time on target, Shot Vision, history chart, diagnosis and coach notes
+- **Coach with 15 methods** plus the weakness drill, background calibration and coach questions
 - **Progress page:** 30-day progress overall and per skill, daily rating chart, activity heatmap, skill radar, run history
-- **Rewards:** XP for drills, daily quests, playlists and matches, 30 levels with unlocks (titles, target colours, rooms, avatar shapes and frames), 24 badges, streak bonus
-- **Profile:** name, title, avatar colour, shape and frame, stats, skill radar, personal bests and badges. Other players can view your profile in a party, and you see the profiles of everyone you played with
-- **Sensitivity Finder:** pick any game, test 7 sensitivities blind (flicking + tracking), rate how each felt. Aimr fits a curve and shows the best value for every supported game
-- **Sensitivity like in your game:** CS2/CS:GO, Valorant, Apex, Overwatch 2, Call of Duty, TF2/Source, Quake or custom cm/360; FOV is matched (4:3 values are converted). Converter between games
-- **Raw mouse input** (Windows raw input), no mouse acceleration, unlimited FPS, VSync off
-- **Crosshair:** your own (cross, dot, circle, T) or directly the crosshair from **Reticlr** (formerly PennerX): pick one of your Reticlr profiles or paste a `CSX1-` share code
-- **Multiplayer without a server:** real **1v1 fight** (move, take cover and shoot, first to 5 kills), 1v1 score race, free for all (up to 8), Instashot (shared targets), party with chat. Share the party code; on the same network it always works, over the internet Aimr opens the port via UPnP (otherwise forward UDP port 47123 on your router). Wins give XP and badges
+- **Rewards:** XP for drills, daily quests, playlists and matches, 30 levels with unlocks, 24 badges, streak bonus
+- **Profile** that other players can view in a party
+- **Sensitivity Finder:** test 7 sensitivities blind (flicking + tracking), rate how each felt; Aimr fits a curve and shows the best value for every game
+- **Raw mouse input** (Windows raw input), no mouse acceleration, unlimited FPS, VSync off, works offline
+- **Crosshair:** your own or directly the crosshair from **Reticlr** (formerly PennerX)
+- **Multiplayer without a server:** real 1v1 fight, score race, free for all (up to 8), Instashot, party with chat (UPnP or UDP port 47123)
+
+Game tiles are drawn by Aimr: no official artwork or logos are included. Game names belong to their owners.
 
 ## Data
 
