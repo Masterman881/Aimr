@@ -4,6 +4,14 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.6.1
+
+- **Multiplayer over the internet works without touching the router:** Aimr now connects two PCs directly, even if the router does not support automatic port opening (UPnP). Before, many players only got a code for their own Wi-Fi
+- **One code for everyone:** the same short code (like `ABC-DEF-GHJ`) works at home and over the internet. Copy it, your friend pastes it and presses Join
+- Once you copied your code, your lobby stays open while you look at other tabs
+- Clear messages when a lobby cannot be found or a network blocks the connection
+- Both players need 1.6.1 or newer. A few networks (some mobile data, some company Wi-Fi, VPNs) still block direct connections
+
 ## New in 1.6
 
 - **Multiplayer tab = your lobby:** open the tab and you stand in your own 3D lobby right away. Quick match, fight a bot, invite friends or join with a code, all from there. New players walk in and wave
@@ -79,12 +87,14 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 - **Sensitivity Finder:** test 7 sensitivities blind (flicking + tracking), rate how each felt; Aimr fits a curve and shows the best value for every game
 - **Raw mouse input** (Windows raw input), no mouse acceleration, unlimited FPS, VSync off, works offline
 - **Crosshair:** your own or directly the crosshair from **Reticlr** (formerly PennerX)
-- **Multiplayer without a server:** real 1v1 fight with 4 weapons, score race, free for all (up to 8), Instashot, party with chat (UPnP or UDP port 47123)
+- **Multiplayer without a server:** real 1v1 fight with 4 weapons, score race, free for all (up to 8), Instashot, party with chat. Connects directly from PC to PC with a short code
 
 Game tiles are drawn by Aimr: no official artwork or logos are included. Game names belong to their owners.
 
 ## Data
 
-History, profile and settings are stored in `%APPDATA%\Aimr` (`runs.json`, `profile.json`, `settings.json`). Nothing is uploaded. In a party only your profile card (name, level, stats, badges) is shared with the other players.
+History, profile and settings are stored in `%APPDATA%\Aimr` (`runs.json`, `profile.json`, `settings.json`). Nothing of it is uploaded. In a party only your profile card (name, level, stats, badges) is shared with the other players.
+
+For multiplayer over the internet, Aimr asks a public STUN server for your internet address and passes it to your friend's PC through public MQTT brokers (HiveMQ, EMQX, Mosquitto), encrypted with your party code. After that both PCs talk directly, so players in a party can technically see each other's IP address.
 
 Discord: https://discord.gg/neGXPzFZ3p · © ViaCode
