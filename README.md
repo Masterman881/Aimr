@@ -4,6 +4,17 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.8
+
+- **A completely new, realistic look:** real photo surfaces, real skies, soft shadows and reflections instead of the toy look
+- **All 22 characters are real-looking people now.** Everything you bought is still yours: characters, weapon skins, dances and credits
+- **All 7 maps rebuilt:** Factory Yard, Palm Island, Pine Camp, Sunset City, Frost Peak, Desert Town and Old Fort, plus a new training yard
+- **8 new weapon models** made of steel, wood and polymer, with all weapon skins
+- **Graphics: Beautiful or Fast** (Settings, Video & app). Fast gives a lot more FPS on weaker PCs
+- Dark, calm menus, new lobby, podium and shop pictures
+- The download is bigger than before
+- Both players need 1.8 to play together
+
 ## New in 1.7
 
 - **Real characters instead of robots:** 22 people with faces, clothes and hands, from Rookie and Farmer Joe to Blaze, Golden King and Seraph. They run, sprint, crouch, jump, aim, reload and fall over. Characters you bought stay yours
@@ -115,6 +126,6 @@ Quick match uses a public room on the same brokers. Aimr only posts a random num
 
 ## Credits
 
-Characters, weapons and map models by [Quaternius](https://quaternius.com) (CC0, public domain).
+Characters (and the SMG and shotgun models) from the [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) avatar library (MIT licence, Copyright (c) 2020 Microsoft; full text in Aimr under Settings, Video & app, Licences). Maps, photos, skies, pistol and sniper rifle from [Poly Haven](https://polyhaven.com) (CC0). Animations by [Quaternius](https://quaternius.com) (CC0).
 
 Discord: https://discord.gg/neGXPzFZ3p · © ViaCode
