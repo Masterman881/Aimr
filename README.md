@@ -4,6 +4,20 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.7
+
+- **Real characters instead of robots:** 22 people with faces, clothes and hands, from Rookie and Farmer Joe to Blaze, Golden King and Seraph. They run, sprint, crouch, jump, aim, reload and fall over. Characters you bought stay yours
+- **7 new bright maps:** Sky Arena, Palm Island, Pine Camp, Sunset City, Frost Peak, Desert Town and Temple Garden, with sky, sun, plants and houses. Pick your map by its picture
+- **8 weapons:** shotgun, silent crossbow, heavy LMG and revolver are new. New models for all of them, held by your character's own hands, with muzzle flash, flying cases, bolt and magazine animations. F looks at your weapon
+- **13 weapon skins** for credits, some of them animated (Magma, Galaxy, Live Wire, Rainbow Rush ...)
+- **Sprint (Shift) and slide (Ctrl while sprinting)**
+- **Dance in the fight:** B dances in third person, B again for your next dance. 20 dances, also for teasing the loser
+- **Real fight display:** HP bar with the damage you just took, HP bar over the enemy, score with a mark per kill, weapon slots with pictures, reload ring, red arcs that show where you were hit from, "Eliminated" and streak messages
+- **Quick match over the internet, peer to peer:** finds other players who search right now, anywhere, without a game server. Nobody there after 25 seconds? A bot plays
+- **Fixed:** after a win or loss the mouse is back, so the buttons can be clicked
+- Brighter menus, lobby, loading screens and training room ("Sky Blue" is the new default, the old look is in Settings)
+- Both players need 1.7 to play together
+
 ## New in 1.6.1
 
 - **Multiplayer over the internet works without touching the router:** Aimr now connects two PCs directly, even if the router does not support automatic port opening (UPnP). Before, many players only got a code for their own Wi-Fi
@@ -96,5 +110,11 @@ Game tiles are drawn by Aimr: no official artwork or logos are included. Game na
 History, profile and settings are stored in `%APPDATA%\Aimr` (`runs.json`, `profile.json`, `settings.json`). Nothing of it is uploaded. In a party only your profile card (name, level, stats, badges) is shared with the other players.
 
 For multiplayer over the internet, Aimr asks a public STUN server for your internet address and passes it to your friend's PC through public MQTT brokers (HiveMQ, EMQX, Mosquitto), encrypted with your party code. After that both PCs talk directly, so players in a party can technically see each other's IP address.
+
+Quick match uses a public room on the same brokers. Aimr only posts a random number and a one-time lobby code there, and only while you search. Whoever joins that lobby (or whose lobby you join) learns your IP address, like in every peer-to-peer game. If you do not want that with strangers, play with friends or bots.
+
+## Credits
+
+Characters, weapons and map models by [Quaternius](https://quaternius.com) (CC0, public domain).
 
 Discord: https://discord.gg/neGXPzFZ3p · © ViaCode
