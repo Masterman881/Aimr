@@ -4,6 +4,19 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 
 **Download:** go to [Releases](https://github.com/Masterman881/Aimr/releases/latest) and run `Aimr-Setup-x.y.z.exe`. Installs for your user only, no admin rights needed. Aimr updates itself (with a SHA-256 check).
 
+## New in 1.6
+
+- **Multiplayer tab = your lobby:** open the tab and you stand in your own 3D lobby right away. Quick match, fight a bot, invite friends or join with a code, all from there. New players walk in and wave
+- **4 weapons:** Pulse Rifle, SMG, Rail Sniper (with scope) and Blaster. Keys 1-4, Q or mouse wheel to switch, R to reload. Each has its own model, sound, magazine, spread, recoil and damage over distance
+- **Better movement:** crouch (Ctrl / C), smoother acceleration, jump buffer, landing dip and head bob
+- **Fights feel better:** damage numbers, gold head-shot marker, robots burst into parts, spawn shield (1.5 s), self-repair after 4 s out of combat, sudden death on a tie, final kill in slow motion
+- **Smarter bot:** sees in a 120° cone, hears your shots, aims better the longer it sees you, uses its own weapon and reloads, backs off when hurt and never shoots through walls or your spawn shield
+- **Loading screens:** a VS screen with both robots before every fight, a drill card before every drill
+- **New end screen:** the winner dances on the podium in gold light and confetti, the loser stands below
+- **6 new animated robots:** Frostbyte, Inferno, Glitch, Hologram, Seraph (energy wings) and Prism (rainbow)
+- **Better dances:** all 12 dances reworked with knees and elbows, plus a new walk cycle
+- "Versus" is now called **Multiplayer** everywhere
+
 ## New in 1.5
 
 - **Quick match:** finds another player in your network automatically. Nobody there? You fight a **bot** that is as strong as you (the bot runs around, takes cover and shoots back)
@@ -66,7 +79,7 @@ Free 3D aim trainer for Windows. Train flicking, tracking, target switching, rea
 - **Sensitivity Finder:** test 7 sensitivities blind (flicking + tracking), rate how each felt; Aimr fits a curve and shows the best value for every game
 - **Raw mouse input** (Windows raw input), no mouse acceleration, unlimited FPS, VSync off, works offline
 - **Crosshair:** your own or directly the crosshair from **Reticlr** (formerly PennerX)
-- **Multiplayer without a server:** real 1v1 fight, score race, free for all (up to 8), Instashot, party with chat (UPnP or UDP port 47123)
+- **Multiplayer without a server:** real 1v1 fight with 4 weapons, score race, free for all (up to 8), Instashot, party with chat (UPnP or UDP port 47123)
 
 Game tiles are drawn by Aimr: no official artwork or logos are included. Game names belong to their owners.
 
